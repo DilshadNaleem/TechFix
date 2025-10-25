@@ -1,0 +1,470 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\webservices\\additem.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\webservices\\additem.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\customer\\orderitemcustomer.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\customer\\orderitemcustomer.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\customer\\orderitemcustomer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\customer\\orderitemcustomer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|c:\\users\\hp\\desktop\\soc1\\soc\\soc\\admin\\additem.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\admin\\additem.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\webservices\\orderviewseller.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\webservices\\orderviewseller.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\seller\\vieworder.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\seller\\vieworder.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\seller\\vieworder.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\seller\\vieworder.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\webservices\\viewcustomerorders.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\webservices\\viewcustomerorders.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\seller\\itemsearch.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\seller\\itemsearch.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\seller\\itemsearch.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\seller\\itemsearch.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\customer\\searchitem.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\customer\\searchitem.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\customer\\searchitem.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\customer\\searchitem.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\webservices\\customermanage.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\webservices\\customermanage.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\admin\\viewcustomerorder.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\admin\\viewcustomerorder.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\admin\\viewcustomerorder.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\admin\\viewcustomerorder.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\admin\\search.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\admin\\search.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Search.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:SOC\\Admin\\Search.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\admin\\order.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\admin\\order.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\OrderService.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:SOC\\WebServices\\OrderService.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\admin\\order.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\admin\\order.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Categories.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:SOC\\Admin\\Categories.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\webservices\\category.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\webservices\\category.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Categories.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:SOC\\Admin\\Categories.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\admin\\additem.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\admin\\additem.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\webservices\\additemoriginal.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\webservices\\additemoriginal.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\admin\\viewcustomerorder.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\admin\\viewcustomerorder.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\soc\\customer\\orderitemcustomer.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:soc\\customer\\orderitemcustomer.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Order.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CED3AA64-0BFB-447B-BC4E-2F4563F9E7DF}|SOC\\SOC.csproj|solutionrelative:SOC\\Admin\\Order.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderService.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\OrderService.asmx.cs",
+              "RelativeDocumentMoniker": "SOC\\WebServices\\OrderService.asmx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\OrderService.asmx.cs",
+              "RelativeToolTip": "SOC\\WebServices\\OrderService.asmx.cs",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAmwLUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T12:38:31.654Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddItem.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\AddItem.aspx",
+              "RelativeDocumentMoniker": "SOC\\Admin\\AddItem.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\AddItem.aspx",
+              "RelativeToolTip": "SOC\\Admin\\AddItem.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-09-11T16:09:30.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ViewCustomerOrders.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\ViewCustomerOrders.asmx.cs",
+              "RelativeDocumentMoniker": "SOC\\WebServices\\ViewCustomerOrders.asmx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\ViewCustomerOrders.asmx.cs",
+              "RelativeToolTip": "SOC\\WebServices\\ViewCustomerOrders.asmx.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAAAEIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T21:26:32.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "itemSearch.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Seller\\itemSearch.aspx.cs",
+              "RelativeDocumentMoniker": "SOC\\Seller\\itemSearch.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Seller\\itemSearch.aspx.cs",
+              "RelativeToolTip": "SOC\\Seller\\itemSearch.aspx.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABkAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T18:05:19.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderItemCustomer.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Customer\\OrderItemCustomer.aspx",
+              "RelativeDocumentMoniker": "SOC\\Customer\\OrderItemCustomer.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Customer\\OrderItemCustomer.aspx",
+              "RelativeToolTip": "SOC\\Customer\\OrderItemCustomer.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-09-14T12:54:04.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderItemCustomer.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Customer\\OrderItemCustomer.aspx.cs",
+              "RelativeDocumentMoniker": "SOC\\Customer\\OrderItemCustomer.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Customer\\OrderItemCustomer.aspx.cs",
+              "RelativeToolTip": "SOC\\Customer\\OrderItemCustomer.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAOAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T20:18:53.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddItem.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\AddItem.asmx.cs",
+              "RelativeDocumentMoniker": "SOC\\WebServices\\AddItem.asmx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\AddItem.asmx.cs",
+              "RelativeToolTip": "SOC\\WebServices\\AddItem.asmx.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAN0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-12T09:40:58.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ViewOrder.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Seller\\ViewOrder.aspx.cs",
+              "RelativeDocumentMoniker": "SOC\\Seller\\ViewOrder.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Seller\\ViewOrder.aspx.cs",
+              "RelativeToolTip": "SOC\\Seller\\ViewOrder.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACgAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-12T12:07:05.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ViewOrder.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Seller\\ViewOrder.aspx",
+              "RelativeDocumentMoniker": "SOC\\Seller\\ViewOrder.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Seller\\ViewOrder.aspx",
+              "RelativeToolTip": "SOC\\Seller\\ViewOrder.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-09-11T21:24:38.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderViewSeller.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\OrderViewSeller.asmx.cs",
+              "RelativeDocumentMoniker": "SOC\\WebServices\\OrderViewSeller.asmx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\OrderViewSeller.asmx.cs",
+              "RelativeToolTip": "SOC\\WebServices\\OrderViewSeller.asmx.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAFMAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-12T12:06:08.588Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "itemSearch.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Seller\\itemSearch.aspx",
+              "RelativeDocumentMoniker": "SOC\\Seller\\itemSearch.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Seller\\itemSearch.aspx",
+              "RelativeToolTip": "SOC\\Seller\\itemSearch.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-09-11T18:04:16.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SearchItem.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Customer\\SearchItem.aspx.cs",
+              "RelativeDocumentMoniker": "SOC\\Customer\\SearchItem.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Customer\\SearchItem.aspx.cs",
+              "RelativeToolTip": "SOC\\Customer\\SearchItem.aspx.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABsAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T21:22:29.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SearchItem.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Customer\\SearchItem.aspx",
+              "RelativeDocumentMoniker": "SOC\\Customer\\SearchItem.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Customer\\SearchItem.aspx",
+              "RelativeToolTip": "SOC\\Customer\\SearchItem.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-09-11T21:21:55.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerManage.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\CustomerManage.asmx.cs",
+              "RelativeDocumentMoniker": "SOC\\WebServices\\CustomerManage.asmx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\CustomerManage.asmx.cs",
+              "RelativeToolTip": "SOC\\WebServices\\CustomerManage.asmx.cs",
+              "ViewState": "AQIAAMgAAAAAAAAAAAAIwMwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T18:29:05.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ViewCustomerOrder.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\ViewCustomerOrder.aspx.cs",
+              "RelativeDocumentMoniker": "SOC\\Admin\\ViewCustomerOrder.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\ViewCustomerOrder.aspx.cs",
+              "RelativeToolTip": "SOC\\Admin\\ViewCustomerOrder.aspx.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAAACwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T21:38:36.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ViewCustomerOrder.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\ViewCustomerOrder.aspx",
+              "RelativeDocumentMoniker": "SOC\\Admin\\ViewCustomerOrder.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\ViewCustomerOrder.aspx",
+              "RelativeToolTip": "SOC\\Admin\\ViewCustomerOrder.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-09-11T21:24:30.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Search.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Search.aspx.cs",
+              "RelativeDocumentMoniker": "SOC\\Admin\\Search.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Search.aspx.cs",
+              "RelativeToolTip": "SOC\\Admin\\Search.aspx.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAACIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T05:34:04.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Search.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Search.aspx",
+              "RelativeDocumentMoniker": "SOC\\Admin\\Search.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Search.aspx",
+              "RelativeToolTip": "SOC\\Admin\\Search.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-09-11T14:11:07.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Order.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Order.aspx",
+              "RelativeDocumentMoniker": "SOC\\Admin\\Order.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Order.aspx",
+              "RelativeToolTip": "SOC\\Admin\\Order.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-09-18T05:27:29.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Order.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Order.aspx.cs",
+              "RelativeDocumentMoniker": "SOC\\Admin\\Order.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Order.aspx.cs",
+              "RelativeToolTip": "SOC\\Admin\\Order.aspx.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAmwJAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T21:14:34.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Categories.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Categories.aspx.cs",
+              "RelativeDocumentMoniker": "SOC\\Admin\\Categories.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Categories.aspx.cs",
+              "RelativeToolTip": "SOC\\Admin\\Categories.aspx.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAAAFMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T14:18:49.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Category.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\Category.asmx.cs",
+              "RelativeDocumentMoniker": "SOC\\WebServices\\Category.asmx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\Category.asmx.cs",
+              "RelativeToolTip": "SOC\\WebServices\\Category.asmx.cs",
+              "ViewState": "AQIAAJEAAAAAAAAAAAAAAK0AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-12T09:44:39.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Categories.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Categories.aspx",
+              "RelativeDocumentMoniker": "SOC\\Admin\\Categories.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Categories.aspx",
+              "RelativeToolTip": "SOC\\Admin\\Categories.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-09-11T15:51:08.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddItem.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\AddItem.aspx.cs",
+              "RelativeDocumentMoniker": "SOC\\Admin\\AddItem.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\AddItem.aspx.cs",
+              "RelativeToolTip": "SOC\\Admin\\AddItem.aspx.cs",
+              "ViewState": "AQIAAHsAAAAAAAAAAAAAAJUAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T18:18:02.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddItemOriginal.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\AddItemOriginal.asmx.cs",
+              "RelativeDocumentMoniker": "SOC\\WebServices\\AddItemOriginal.asmx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\WebServices\\AddItemOriginal.asmx.cs",
+              "RelativeToolTip": "SOC\\WebServices\\AddItemOriginal.asmx.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAmwC8AAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T21:25:58.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ViewCustomerOrder.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\ViewCustomerOrder.aspx.designer.cs",
+              "RelativeDocumentMoniker": "SOC\\Admin\\ViewCustomerOrder.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\ViewCustomerOrder.aspx.designer.cs",
+              "RelativeToolTip": "SOC\\Admin\\ViewCustomerOrder.aspx.designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T21:42:17.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderItemCustomer.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Customer\\OrderItemCustomer.aspx.designer.cs",
+              "RelativeDocumentMoniker": "SOC\\Customer\\OrderItemCustomer.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Customer\\OrderItemCustomer.aspx.designer.cs",
+              "RelativeToolTip": "SOC\\Customer\\OrderItemCustomer.aspx.designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T21:22:25.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Order.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Order.aspx.designer.cs",
+              "RelativeDocumentMoniker": "SOC\\Admin\\Order.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\SOC1\\SOC\\SOC\\Admin\\Order.aspx.designer.cs",
+              "RelativeToolTip": "SOC\\Admin\\Order.aspx.designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T16:09:34.55Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
